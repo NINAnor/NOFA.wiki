@@ -1,5 +1,3 @@
-NOFA from R quick guide
-================
 Anders G. Finstad, Kim Magnus Bærum
 
 **Date:** 2017-02-15
