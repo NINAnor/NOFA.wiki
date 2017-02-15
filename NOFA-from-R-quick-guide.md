@@ -105,7 +105,7 @@ Surce file the file, this will run the file containing the code above, if you na
 source("db_connect.R")
 ```
 
-Also, if you'r really working a lot against NOFAdb and frequently on a slow internet connection, you may consider setting up a copy on your own workstation. This works fine if you have enough disk space and it's easy to create a shell script that can be re-run for frequent updates, at least if you work on a linux machine (see e.g. <https://ntnu.box.com/shared/static/hj8e8hbwlcjct1hqdpwgohipz5l6rl17.sh>). Connecting to a local database is much as the same as above, exept "host=localhost", and the dbname may be different (I use "nofa\_local"). If your' local postgres installation is set up in the rigth way you will not need password or username either. Another option, that probably is a lot simpler, is to run your quiery script (see below) and store the output as dataframes or whatever as .Rdata
+Also, if you'r really working a lot against NOFAdb and frequently on a slow internet connection, you may consider setting up a copy on your own workstation. This works fine if you have enough disk space and it's easy to create a shell script that can be re-run for frequent updates. Connecting to a local database is much as the same as above, exept "host=localhost", and the dbname may be different (I use "nofa\_local"). If your' local postgres installation is set up in the rigth way you will not need password or username either. Another option, that probably is a lot simpler, is to run your quiery script (see below) and store the output as dataframes or whatever as .Rdata
 
 ### Database structure
 
