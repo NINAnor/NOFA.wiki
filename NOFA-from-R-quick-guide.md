@@ -261,7 +261,7 @@ x <- data.frame(x) # ggplot2 does not like data of class tbl_postgres, convert t
 ggplot(x) + aes(decimalLongitude,decimalLatitude,establishmentMeans) + geom_point(aes(colour=establishmentMeans))+ ggtitle("Pike") + borders(database = "world", regions = c("Norway","Sweden","Finland"), fill = NA, colour = "grey50",xlim=c(0,35),ylim=c(55,73)) + xlab("") + ylab("") 
 ```
 
-![](NOFA_R_quickguide_files/figure-markdown_github/get_data_pipes,-1.png)
+![](https://github.com/NINAnor/NOFA/blob/master/wiki/get_data_pipes%2C-1.png)
 
 ``` r
 dbDisconnect(nofa_db$con) # disconnect 
