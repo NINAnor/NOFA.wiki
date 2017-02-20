@@ -10,8 +10,8 @@ The following code snippet shows how to fetch spatial data from PostGIS into R.
     # Define driver
     drv<-dbDriver("PostgreSQL")
     # Define database connection
-    con<-dbConnect(drv,dbname="nofa",user="nofa_guest",
-    password="guest_noa",host="vm-srv-finstad.vm.vntnu.no")
+    con<-dbConnect(drv,dbname="nofa",user="usermname",
+    password="password",host="vm-srv-finstad.vm.vntnu.no")
 
     # Define SQL query
     name<-"SELECT * FROM temporary.kautokeino_lakes"
