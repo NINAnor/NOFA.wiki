@@ -1,11 +1,3 @@
-Welcome to the NOFA wiki!
-
-# Brief intro
-
-## Content
-
-## Structure
-* [Interactive visualization of database structure](http://folk.ntnu.no/vmzomdav/NOFA/)
-
-## Spatial scope
 ![](https://github.com/NINAnor/NOFA/blob/master/wiki/NOFA_illustration.png)
+
+The NOFA database is used by projects studying freshwater ecosystems across Fenoscandia. The database is used as a data aggregation tool linking biological observations to environmental / spatial data. Biological observations comes from both inn-house datasets held by project participants as well as datasets published by [GBIF](https://gbif.org). Choose topic from the menu on the right.    
