@@ -1,7 +1,11 @@
 Welcome to the NOFA wiki!
 
-![](https://github.com/NINAnor/NOFA/blob/master/wiki/NOFA_illustration.png)
+# Brief intro
 
-### Quick start
+## Content
 
+## Structure
 * [Interactive visualization of database structure](http://folk.ntnu.no/vmzomdav/NOFA/)
+
+## Spatial scope
+![](https://github.com/NINAnor/NOFA/blob/master/wiki/NOFA_illustration.png)
