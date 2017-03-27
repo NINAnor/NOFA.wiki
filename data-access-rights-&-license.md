@@ -7,7 +7,7 @@ The two main columns/terms containing this information is [accessRights](http://
 * **public:** Available for public use. For terms of use see licence, and potentially [informationWitheld](http://tdwg.github.io/dwc/terms/index.htm#informationWithheld) or [dataGeneralizations](http://tdwg.github.io/dwc/terms/index.htm#dataGeneralizations) for potential information disclosed. 
 * **restrictions:** Data with some restrictions. Please contact persons(s) listed under [recordedBy](http://tdwg.github.io/dwc/terms/index.htm#recordedBy) for further information. 
 
-**license** should be one of three: 
+**license** should be one of three, listed with full URL to legal document: 
 * CC-BY 4.0 (or other CC-BY version): https://creativecommons.org/licenses/by/4.0/legalcode
 * CC-0 https://creativecommons.org/publicdomain/zero/1.0/legalcode
 * NLOD (Norsk Offentlig Lisens)
