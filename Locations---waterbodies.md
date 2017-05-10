@@ -9,4 +9,4 @@ Waterbody identifiers include:
 * fi_nro: Finish waterbody ID "nro" as used in http://rajapinnat.ymparisto.fi/api/jarvirajapinta/1.0/odata/Jarvi
 * ebint: Integer waterbody ID "ebint" as used by the ECCO/BIWA project
 
-The location table can be viewed online as a google fusion table. Here, you can search and filter on location type and other characteristics as well as browse through online maps. 
+The location table can be viewed [online as a google fusion table](https://www.google.com/fusiontables/DataSource?docid=18UQKJLShNbSo8KNIjJad3rsrf5ON55zSn0vDq21I). Here, you can search and filter on location type and other characteristics as well as browse through online maps. 
