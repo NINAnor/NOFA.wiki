@@ -1,4 +1,3 @@
-# Controlled vocabulary and lookup tables
 Quite a lot of terms users controlled vocabularies / lookup tables in order to restrict entries in order to make data understandable. This is both descriptive terms (e.g. sex can be described as either; male, female, hermaphrodite or undetermined) or taxon names which needs to conform to published standards. 
 
 Table naming policy: Lookup tables are indicated by "l_*nameofterm*". Administrative tables / metadata tables are indicated by "m_*somenameofcontent*". 
