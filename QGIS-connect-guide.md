@@ -2,7 +2,7 @@ Start QGIS and right click on the postGIS symbol in the browser window. A window
 
 ![](https://github.com/NINAnor/NOFA/blob/master/wiki/figs/qgis_connect_1.png)
 
-![](https://github.com/NINAnor/NOFA/blob/master/wiki/figs/qgis_connect_2.png)
+![](https://github.com/NINAnor/NOFA/blob/master/wiki/figs/qgis_connect_2b.png)
 
 Click on “new” connection and enter connections details (written below) in the pop-up window. 
 
