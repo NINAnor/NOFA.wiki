@@ -1,0 +1,9 @@
+samplingProtocol, describing the method employed in the sampling event and has a controlled vocabulary / thesaurus found in the samplingProtocol column of the l_samplingProtocol table (provides a foreign key to the samplingProtocol in the event table). 
+
+The content is a underscore (_) separated string of hierarchically ordered descriptive terms. For example, '**survey_gillnet_multiMesh_nordic**' means that this is a **survey** (scientific grade investigation), the method employd is **gillnet** of type **multimesh** of the **nordic** type. 
+
+The main starting points are **survery** (explained above) and **observation** (indicating a more random, non scientific observation, e.g. type citizen science). As such the term '**observation_lure'** would indicate an observation occurring taken in a non-structured way by catching something with a lure. 
+
+There are also a number of other descriptive columns/field of the l_samplingProtocol tables. 
+
+Gillnet sampling events can be added considerable detail if desirable. e.g. **'survey_gillnet_bottom_singleMesh_10mm_30x1.5m'** indicates that the sampling event comes from a structured/scientific gillnet survey with a bottom gillnet of type single mesh size, with mesh 10mm of size 30x1.5m. Note that the area of the gillnet should be indicated in the sampleSizeValue field of the event table, but that this may be a multiplier of the single gillnet area if the sampling event area a composite of multiple gillnets (e.g. the sampling event refers to a gillnet series) with the number of gillnets employed are given in the samplingEffort field of the event table. 
