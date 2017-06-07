@@ -12,10 +12,10 @@ Remember to use the appropriate account depending upon what you want to do. If y
 * **Name**: NOFA (or whatever you want the db to be displayed as in QGIS, this is only for naming the view internally in QGIS)
 * **Host**: [the address to the server] 
 * **Database**: nofa
-* **username**: [your username]
-* **password**: [your password]
+* **Username**: [your username]
+* **Password**: [your password]
 
-Click the on “list also tables without geometris if you want to display and read tables without geographic information. If your primary purpose is to have a visual look at the geographic distribution of data, you probably don’t want that. 
+Click the on “list also tables without geometries if you want to display and read tables without geographic information. If your primary purpose is to have a visual look at the geographic distribution of data, you probably don’t want that. 
 
 QGIS will now in the browser panel display the tables of the database. Click OK and you can then add the layers to QGIS as you would with any other local stored other layer from the browser window in QGIS. You are probably after one of the pre-made views of the database that aggregate info into different tables to a spatial enabled view (see below). WARNING! Some of the tables are very large (e.g. the location or the lake table). It is recommended that you use one of the appropriate views for displaying or map data. 
 
