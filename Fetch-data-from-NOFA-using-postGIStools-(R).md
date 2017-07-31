@@ -25,3 +25,5 @@ The following code snippet shows how to fetch spatial data from PostGIS into R.
     # Clear and close connection
     dbDisconnect(con)
 
+
+See also [vignette on cran](https://cran.r-project.org/web/packages/postGIStools/vignettes/postGIStools-vignette.html)
