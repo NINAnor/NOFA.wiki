@@ -14,7 +14,7 @@ The following code snippet shows how to fetch spatial data from PostGIS into R.
     password="password",host="serveraddress")
 
     # Define SQL query
-    name<-"SELECT * FROM temporary.kautokeino_lakes"
+    name<-"SELECT \"occurrenceStatus\" FROM  nofa.\"l_occurrenceStatus\""
 
     # Send query to database
     rs<- get_postgis_query (con,name)
@@ -27,3 +27,17 @@ The following code snippet shows how to fetch spatial data from PostGIS into R.
 
 
 See also [vignette on cran](https://cran.r-project.org/web/packages/postGIStools/vignettes/postGIStools-vignette.html)
+
+**Attention!**
+
+Names with capital letters will by default made to small letters if there are no quotes around. In R these quotes `"` need to be escaped using `\`.
+
+
+raw SQL string:
+
+> `SELECT "occurrenceStatus" FROM  nofa."l_occurrenceStatus"`
+
+SQL string that you use in R:
+
+> `SELECT \"occurrenceStatus\" FROM  nofa.\"l_occurrenceStatus\"`
+
